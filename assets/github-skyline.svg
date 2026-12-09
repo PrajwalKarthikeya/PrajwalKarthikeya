@@ -68,7 +68,7 @@
 
       <rect x="75" y="2" width="155" height="26" rx="6" fill="#161b22" stroke="#238636" />
       <circle cx="90" cy="15" r="4" fill="#39d353" />
-      <text x="100" y="19" fill="#e6edf3" font-size="12" font-weight="600">939 Contributions</text>
+      <text x="100" y="19" fill="#e6edf3" font-size="12" font-weight="600">941 Contributions</text>
     </g>
   </g>
 
@@ -304,7 +304,10 @@
     </g>
     <rect x="736.1" y="278" width="10" height="2" fill="#21262d" rx="1" />
     <rect x="750.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="764.8" y="278" width="10" height="2" fill="#21262d" rx="1" />
+    <g>
+      <rect x="764.8" y="261.3" width="10" height="18.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
+      <line x1="766.8" y1="270.0" x2="772.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
+    </g>
     <rect x="779.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
     <rect x="793.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
     <rect x="807.8" y="278" width="10" height="2" fill="#21262d" rx="1" />
