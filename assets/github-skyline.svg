@@ -309,7 +309,7 @@
       <line x1="766.8" y1="270.0" x2="772.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
     </g>
     <rect x="779.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="793.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="793.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
     <rect x="807.8" y="278" width="10" height="2" fill="#21262d" rx="1" />
   </g>
 
