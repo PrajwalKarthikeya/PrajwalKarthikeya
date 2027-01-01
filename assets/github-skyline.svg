@@ -64,252 +64,68 @@
     <!-- Stats Badges -->
     <g transform="translate(530, 0)">
       <rect x="0" y="2" width="65" height="26" rx="6" fill="#161b22" stroke="#30363d" />
-      <text x="32.5" y="19" fill="#58a6ff" font-size="12" font-weight="600" text-anchor="middle">2026</text>
+      <text x="32.5" y="19" fill="#58a6ff" font-size="12" font-weight="600" text-anchor="middle">2027</text>
 
       <rect x="75" y="2" width="155" height="26" rx="6" fill="#161b22" stroke="#238636" />
       <circle cx="90" cy="15" r="4" fill="#39d353" />
-      <text x="100" y="19" fill="#e6edf3" font-size="12" font-weight="600">941 Contributions</text>
+      <text x="100" y="19" fill="#e6edf3" font-size="12" font-weight="600">0 Contributions</text>
     </g>
   </g>
 
   <!-- Towers & Buildings -->
   <g>
     <rect x="62.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="76.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="90.8" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="105.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="119.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <g>
-      <rect x="133.9" y="261.3" width="10" height="18.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="135.9" y1="270.0" x2="141.9" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <rect x="148.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="162.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="176.9" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="191.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="205.6" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="219.9" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="234.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="248.6" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="262.9" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="277.3" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="291.6" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="305.9" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <g>
-      <rect x="320.3" y="255.3" width="10" height="24.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="322.3" y1="270.0" x2="328.3" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="322.3" y1="258.0" x2="328.3" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <g>
-      <rect x="334.6" y="258.3" width="10" height="21.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="336.6" y1="270.0" x2="342.6" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <g>
-      <rect x="349.0" y="253.8" width="10" height="26.2" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="351.0" y1="270.0" x2="357.0" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="351.0" y1="258.0" x2="357.0" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <rect x="363.3" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="377.6" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="392.0" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="406.3" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="420.7" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="435.0" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="449.3" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="463.7" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <g>
-      <rect x="478.0" y="262.8" width="10" height="17.2" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="480.0" y1="270.0" x2="486.0" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <rect x="492.4" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="506.7" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="521.0" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <g>
-      <rect x="535.4" y="252.3" width="10" height="27.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="537.4" y1="270.0" x2="543.4" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="537.4" y1="258.0" x2="543.4" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <g>
-      <rect x="549.7" y="171.4" width="10" height="108.6" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="551.7" y1="270.0" x2="557.7" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="258.0" x2="557.7" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="246.0" x2="557.7" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="234.0" x2="557.7" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="222.0" x2="557.7" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="210.0" x2="557.7" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="198.0" x2="557.7" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="186.0" x2="557.7" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="551.7" y1="174.0" x2="557.7" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="554.7" y1="171.4" x2="554.7" y2="159.4" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="554.7" cy="159.4" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="564.1" y="216.4" width="10" height="63.6" rx="2" fill="url(#towerMed)" stroke="#58a6ff" stroke-width="0.8" opacity="0.95" />
-      <line x1="566.1" y1="270.0" x2="572.1" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="566.1" y1="258.0" x2="572.1" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="566.1" y1="246.0" x2="572.1" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="566.1" y1="234.0" x2="572.1" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="566.1" y1="222.0" x2="572.1" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="569.1" y1="216.4" x2="569.1" y2="204.4" stroke="#58a6ff" stroke-width="1.5" />
-      <circle cx="569.1" cy="204.4" r="2" fill="#ff7b72"  />
-    </g>
-    <g>
-      <rect x="578.4" y="259.8" width="10" height="20.2" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="580.4" y1="270.0" x2="586.4" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <g>
-      <rect x="592.7" y="229.1" width="10" height="50.9" rx="2" fill="url(#towerMed)" stroke="#58a6ff" stroke-width="0.8" opacity="0.95" />
-      <line x1="594.7" y1="270.0" x2="600.7" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="594.7" y1="258.0" x2="600.7" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="594.7" y1="246.0" x2="600.7" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="594.7" y1="234.0" x2="600.7" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="597.7" y1="229.1" x2="597.7" y2="217.1" stroke="#58a6ff" stroke-width="1.5" />
-      <circle cx="597.7" cy="217.1" r="2" fill="#ff7b72"  />
-    </g>
-    <g>
-      <rect x="607.1" y="171.4" width="10" height="108.6" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="609.1" y1="270.0" x2="615.1" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="258.0" x2="615.1" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="246.0" x2="615.1" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="234.0" x2="615.1" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="222.0" x2="615.1" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="210.0" x2="615.1" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="198.0" x2="615.1" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="186.0" x2="615.1" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="609.1" y1="174.0" x2="615.1" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="612.1" y1="171.4" x2="612.1" y2="159.4" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="612.1" cy="159.4" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="621.4" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="623.4" y1="270.0" x2="629.4" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="258.0" x2="629.4" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="246.0" x2="629.4" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="234.0" x2="629.4" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="222.0" x2="629.4" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="210.0" x2="629.4" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="198.0" x2="629.4" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="186.0" x2="629.4" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="174.0" x2="629.4" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="162.0" x2="629.4" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="623.4" y1="150.0" x2="629.4" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="626.4" y1="140.0" x2="626.4" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="626.4" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="635.8" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="637.8" y1="270.0" x2="643.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="258.0" x2="643.8" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="246.0" x2="643.8" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="234.0" x2="643.8" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="222.0" x2="643.8" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="210.0" x2="643.8" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="198.0" x2="643.8" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="186.0" x2="643.8" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="174.0" x2="643.8" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="162.0" x2="643.8" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="637.8" y1="150.0" x2="643.8" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="640.8" y1="140.0" x2="640.8" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="640.8" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="650.1" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="652.1" y1="270.0" x2="658.1" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="258.0" x2="658.1" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="246.0" x2="658.1" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="234.0" x2="658.1" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="222.0" x2="658.1" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="210.0" x2="658.1" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="198.0" x2="658.1" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="186.0" x2="658.1" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="174.0" x2="658.1" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="162.0" x2="658.1" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="652.1" y1="150.0" x2="658.1" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="655.1" y1="140.0" x2="655.1" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="655.1" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="664.4" y="171.4" width="10" height="108.6" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="666.4" y1="270.0" x2="672.4" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="258.0" x2="672.4" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="246.0" x2="672.4" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="234.0" x2="672.4" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="222.0" x2="672.4" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="210.0" x2="672.4" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="198.0" x2="672.4" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="186.0" x2="672.4" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="666.4" y1="174.0" x2="672.4" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="669.4" y1="171.4" x2="669.4" y2="159.4" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="669.4" cy="159.4" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="678.8" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="680.8" y1="270.0" x2="686.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="258.0" x2="686.8" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="246.0" x2="686.8" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="234.0" x2="686.8" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="222.0" x2="686.8" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="210.0" x2="686.8" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="198.0" x2="686.8" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="186.0" x2="686.8" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="174.0" x2="686.8" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="162.0" x2="686.8" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="680.8" y1="150.0" x2="686.8" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="683.8" y1="140.0" x2="683.8" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="683.8" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="693.1" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="695.1" y1="270.0" x2="701.1" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="258.0" x2="701.1" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="246.0" x2="701.1" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="234.0" x2="701.1" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="222.0" x2="701.1" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="210.0" x2="701.1" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="198.0" x2="701.1" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="186.0" x2="701.1" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="174.0" x2="701.1" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="162.0" x2="701.1" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="695.1" y1="150.0" x2="701.1" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="698.1" y1="140.0" x2="698.1" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="698.1" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="707.5" y="140.0" width="10" height="140.0" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="709.5" y1="270.0" x2="715.5" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="258.0" x2="715.5" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="246.0" x2="715.5" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="234.0" x2="715.5" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="222.0" x2="715.5" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="210.0" x2="715.5" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="198.0" x2="715.5" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="186.0" x2="715.5" y2="186.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="174.0" x2="715.5" y2="174.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="162.0" x2="715.5" y2="162.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="709.5" y1="150.0" x2="715.5" y2="150.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="712.5" y1="140.0" x2="712.5" y2="128.0" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="712.5" cy="128.0" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <g>
-      <rect x="721.8" y="187.1" width="10" height="92.9" rx="2" fill="url(#towerHigh)" stroke="#39d353" stroke-width="0.8" opacity="0.95" />
-      <line x1="723.8" y1="270.0" x2="729.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="258.0" x2="729.8" y2="258.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="246.0" x2="729.8" y2="246.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="234.0" x2="729.8" y2="234.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="222.0" x2="729.8" y2="222.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="210.0" x2="729.8" y2="210.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="723.8" y1="198.0" x2="729.8" y2="198.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-      <line x1="726.8" y1="187.1" x2="726.8" y2="175.1" stroke="#39d353" stroke-width="1.5" />
-      <circle cx="726.8" cy="175.1" r="2" fill="#ff7b72" filter="url(#glow)" />
-    </g>
-    <rect x="736.1" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="750.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <g>
-      <rect x="764.8" y="261.3" width="10" height="18.7" rx="2" fill="url(#towerLow)" stroke="#8b949e" stroke-width="0.8" opacity="0.95" />
-      <line x1="766.8" y1="270.0" x2="772.8" y2="270.0" stroke="#ffffff" stroke-width="1" opacity="0.25" />
-    </g>
-    <rect x="779.2" y="278" width="10" height="2" fill="#21262d" rx="1" />
-    <rect x="793.5" y="278" width="10" height="2" fill="#21262d" rx="1" />
+    <rect x="76.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="90.8" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="105.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="119.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="133.9" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="148.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="162.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="176.9" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="191.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="205.6" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="219.9" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="234.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="248.6" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="262.9" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="277.3" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="291.6" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="305.9" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="320.3" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="334.6" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="349.0" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="363.3" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="377.6" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="392.0" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="406.3" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="420.7" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="435.0" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="449.3" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="463.7" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="478.0" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="492.4" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="506.7" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="521.0" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="535.4" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="549.7" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="564.1" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="578.4" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="592.7" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="607.1" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="621.4" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="635.8" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="650.1" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="664.4" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="678.8" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="693.1" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="707.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="721.8" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="736.1" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="750.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="764.8" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="779.2" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
+    <rect x="793.5" y="262.0" width="10" height="18" rx="2" fill="url(#towerFuture)" stroke="#30363d" stroke-dasharray="2,2" opacity="0.4" />
     <rect x="807.8" y="278" width="10" height="2" fill="#21262d" rx="1" />
   </g>
 
